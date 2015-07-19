@@ -1,1 +1,3 @@
-# Fubacon is a Hebocon
+## Rules
+
+## Fubacon is a Hebocon
