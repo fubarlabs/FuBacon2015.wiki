@@ -1,7 +1,7 @@
 Welcome to the FuBacon2015 wiki!
 
-[Rules]
-[Schedule]
+[Rules](Rules)
+[Schedule](Schedule)
 [How to Sign Up]
 [Examples]
 [Inspiration]
